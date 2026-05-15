@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Back wheel -->
+  <circle cx="14" cy="48" r="9" stroke="#333" stroke-width="2.5" fill="#fff"/>
+  <circle cx="14" cy="48" r="3" fill="#888"/>
+  <!-- Front wheel -->
+  <circle cx="50" cy="48" r="9" stroke="#333" stroke-width="2.5" fill="#fff"/>
+  <circle cx="50" cy="48" r="3" fill="#888"/>
+  <!-- Bike frame -->
+  <path d="M14 48 L28 30 L50 48" stroke="#185FA5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M28 30 L42 30 L50 48" stroke="#185FA5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Handlebars -->
+  <line x1="42" y1="30" x2="46" y2="23" stroke="#555" stroke-width="2" stroke-linecap="round"/>
+  <line x1="44" y1="22" x2="48" y2="24" stroke="#555" stroke-width="2" stroke-linecap="round"/>
+  <!-- Rider torso -->
+  <path d="M26 30 L30 17" stroke="#D85A30" stroke-width="3" stroke-linecap="round"/>
+  <!-- Rider arm -->
+  <path d="M30 17 L39 22" stroke="#D85A30" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Rider legs -->
+  <line x1="26" y1="30" x2="20" y2="38" stroke="#444" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="26" y1="30" x2="36" y2="38" stroke="#444" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Helmet -->
+  <circle cx="30" cy="12" r="7" fill="#185FA5"/>
+  <path d="M24 10 Q30 5 36 10" fill="#2A7BD6"/>
+  <rect x="34" y="9" width="5" height="3" rx="1" fill="#88C0F0" opacity="0.7"/>
+  <!-- Visor -->
+  <path d="M25 13 L35 13" stroke="#0D3F73" stroke-width="2" stroke-linecap="round"/>
+</svg>

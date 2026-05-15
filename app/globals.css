@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap");
+
+:root {
+  --font-syne: "Syne", sans-serif;
+  --font-dm-mono: "DM Mono", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-syne);
+  background: #0a0a0a;
+  color: #f0f0e8;
+  min-height: 100vh;
+}
+
+/* Leaflet overrides */
+.leaflet-container {
+  background: #e8eedc !important;
+  font-family: var(--font-syne) !important;
+}
+
+.leaflet-control-attribution {
+  font-size: 10px !important;
+  background: rgba(232, 238, 220, 0.8) !important;
+}
+
+.leaflet-tile-pane {
+  filter: saturate(0.7) brightness(0.95);
+}
+
+/* Custom popup */
+.leaflet-popup-content-wrapper {
+  background: #0a0a0a !important;
+  color: #f0f0e8 !important;
+  border-radius: 8px !important;
+  border: 1px solid rgba(240, 240, 232, 0.15) !important;
+  font-family: var(--font-syne) !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4) !important;
+}
+
+.leaflet-popup-tip {
+  background: #0a0a0a !important;
+}
+
+.leaflet-popup-content {
+  margin: 12px 16px !important;
+}
+
+/* Animated route line */
+@keyframes dashOffset {
+  to {
+    stroke-dashoffset: -20;
+  }
+}
+
+.route-animated path {
+  animation: dashOffset 0.4s linear infinite;
+}
+
+/* Bike mascot wrapper — reset Leaflet divIcon defaults */
+.bike-mascot-wrapper {
+  background: none !important;
+  border: none !important;
+  overflow: visible !important;
+}
+
+/* Bike rider image inside the marker */
+.bike-rider-img {
+  filter: drop-shadow(0 3px 6px rgba(0,0,0,0.35));
+  transition: transform 0.15s ease;
+}
+
+@keyframes bikeRide {
+  0%, 100% { margin-top: 0; }
+  50% { margin-top: -2px; }
+}
+
+.bike-rider-img {
+  animation: bikeRide 0.4s ease-in-out infinite;
+}
